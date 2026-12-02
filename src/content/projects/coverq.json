@@ -1,0 +1,137 @@
+{
+  "name": "CoverQ",
+  "order": 9,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Yazılım testi",
+    "en": "Software testing"
+  },
+  "tagline": {
+    "tr": "Python kodu için pekiştirmeli öğrenmeyle test girdisi seçen kod kapsamı analiz aracı.",
+    "en": "A code coverage analyzer for Python that picks test inputs with reinforcement learning."
+  },
+  "description": {
+    "tr": "Bir Python projesini ve testlerini alıp kodun ne kadarının test edildiğini ölçer, ardından kendi yazdığımız bir Q-learning ajanıyla az sayıda testle yüksek kapsama ulaşan girdileri seçer ve bunlardan pytest dosyası üretir. Kodun kontrol akış grafiğini çizer, 27 kod metriği hesaplar, mutation score ile testlerin gerçekten hata yakalayıp yakalamadığını ölçer ve sonuçları veri setleri üzerinde toplu olarak raporlar. Büyük dil modeli kullanılmaz. HumanEval'in 164 probleminde satır kapsamı %93.9, dal kapsamı %90.7; RL ajanı aynı kapsama rastgele seçimden yaklaşık %35 daha az testle ulaşıyor. Windows için kurulum sihirbazıyla dağıtılır ve kendini GitHub Releases'tan günceller.",
+    "en": "It takes a Python project and its tests, measures how much of the code is tested, then uses a Q-learning agent written from scratch to pick inputs that reach high coverage with few tests, and turns them into a pytest file. It draws the control flow graph, computes 27 code metrics, uses mutation score to check whether the tests actually catch bugs, and reports results across whole datasets. No large language model is involved. On the 164 HumanEval problems it reaches 93.9% line coverage and 90.7% branch coverage, and the RL agent needs about 35% fewer tests than random selection for the same coverage. It ships with a Windows setup wizard and updates itself from GitHub Releases."
+  },
+  "features": {
+    "tr": [
+      "Koddan AST ve kontrol akış grafiği (CFG) çizimi",
+      "27 kod metriği: LOC, cyclomatic complexity, Halstead, maintainability index",
+      "pytest ve coverage.py ile satır ve dal kapsamı",
+      "Gymnasium ortamında Q-learning ile test girdisi seçimi ve rastgele seçimle karşılaştırma",
+      "Kendi AST tabanlı motoruyla mutation testing (7 operatör)",
+      "Hayatta kalan mutantlar için \"şu testi ekle\" önerisi",
+      "HumanEval ve TestGenEval üzerinde toplu değerlendirme, CSV, HTML ve PDF rapor",
+      "0-100 arası CoverQ skoru ve analiz geçmişi",
+      "Üretilen testleri .py ya da .zip paketi olarak dışa aktarma",
+      "Türkçe ve İngilizce arayüz, koyu tema, otomatik güncelleme"
+    ],
+    "en": [
+      "AST and control flow graph (CFG) drawing from code",
+      "27 code metrics: LOC, cyclomatic complexity, Halstead, maintainability index",
+      "Line and branch coverage with pytest and coverage.py",
+      "Test input selection with Q-learning in a Gymnasium environment, compared against random selection",
+      "Mutation testing with its own AST-based engine (7 operators)",
+      "\"Add this test\" suggestions for surviving mutants",
+      "Batch evaluation on HumanEval and TestGenEval with CSV, HTML and PDF reports",
+      "A 0-100 CoverQ score and analysis history",
+      "Export generated tests as a .py file or a .zip package",
+      "Turkish and English UI, dark theme, automatic updates"
+    ]
+  },
+  "tech": [
+    "Python",
+    "Gymnasium",
+    "NumPy",
+    "pytest",
+    "coverage.py",
+    "networkx",
+    "radon",
+    "pandas",
+    "Streamlit",
+    "pywebview",
+    "PyInstaller",
+    "SonarQube"
+  ],
+  "repo": "highlvmami/CoverQ",
+  "links": [
+    {
+      "label": {
+        "tr": "Windows için indir",
+        "en": "Download for Windows"
+      },
+      "url": "https://github.com/highlvmami/CoverQ/releases/latest/download/CoverQ-Setup.exe"
+    }
+  ],
+  "accent": "#3b5bdb",
+  "icon": "🧪",
+  "screenshots": [
+    {
+      "src": "/projects/coverq-genel-bakis.webp",
+      "alt": {
+        "tr": "Genel bakış: tüm analizler tek tıkla, adım adım sonuçlar ve CoverQ skoru",
+        "en": "Overview: every analysis in one click, step-by-step results and the CoverQ score"
+      },
+      "square": true
+    },
+    {
+      "src": "/projects/coverq-rl.webp",
+      "alt": {
+        "tr": "RL ile test üretimi: ajan 20 aday girdiden 8 test seçip %100 kapsama ulaşıyor",
+        "en": "RL test generation: the agent picks 8 tests out of 20 candidates and reaches 100% coverage"
+      }
+    },
+    {
+      "src": "/projects/coverq-graph.webp",
+      "alt": {
+        "tr": "Seçilen fonksiyonun kodu ve kontrol akış grafiği",
+        "en": "Code and control flow graph of the selected function"
+      }
+    },
+    {
+      "src": "/projects/coverq-metrikler.webp",
+      "alt": {
+        "tr": "Modül ve fonksiyon bazında kod metrikleri",
+        "en": "Code metrics per module and function"
+      }
+    },
+    {
+      "src": "/projects/coverq-mutation.webp",
+      "alt": {
+        "tr": "Mutation score: RL'in ürettiği testler 20 mutanttan 19'unu öldürüyor",
+        "en": "Mutation score: tests generated by RL kill 19 of 20 mutants"
+      }
+    },
+    {
+      "src": "/projects/coverq-cover-rate.webp",
+      "alt": {
+        "tr": "Cover rate: kapsanan satırlar yeşil, kapsanmayanlar kırmızı",
+        "en": "Cover rate: covered lines in green, missed lines in red"
+      }
+    },
+    {
+      "src": "/projects/coverq-toplu-rapor.webp",
+      "alt": {
+        "tr": "Toplu rapor: veri setindeki her örnek için kapsam, mutation score ve compilation rate",
+        "en": "Batch report: coverage, mutation score and compilation rate for every sample in a dataset"
+      }
+    },
+    {
+      "src": "/projects/coverq-cfg.webp",
+      "alt": {
+        "tr": "HumanEval/0 için kontrol akış grafiği",
+        "en": "Control flow graph for HumanEval/0"
+      },
+      "portrait": true
+    },
+    {
+      "src": "/projects/coverq-kurulum.webp",
+      "alt": {
+        "tr": "Kurulum sihirbazı: son sürümü indirir, doğrular ve kurar",
+        "en": "Setup wizard: downloads, verifies and installs the latest release"
+      }
+    }
+  ]
+}
