@@ -63,12 +63,12 @@ export const cv = {
 // Teknolojilerin CV'de hangi grupta görüneceği. Listede olmayan "Diğer" grubuna düşer.
 export const skillGroups: { name: Text; items: string[] }[] = [
   { name: { tr: 'Diller', en: 'Languages' }, items: ['TypeScript', 'JavaScript', 'Python', 'C#', 'C', 'C++', 'Go', 'GDScript'] },
-  { name: { tr: 'Ön yüz', en: 'Frontend' }, items: ['React', 'Next.js', 'SvelteKit', 'Tailwind CSS', 'Canvas', 'Web Push', 'Android TWA'] },
+  { name: { tr: 'Ön yüz', en: 'Frontend' }, items: ['React', 'Next.js', 'SvelteKit', 'Tailwind CSS', 'Canvas', 'Web Push', 'Android TWA', 'Streamlit'] },
   { name: { tr: 'Arka uç', en: 'Backend' }, items: ['Node.js', 'Express', 'Flask', 'WebSocket', 'Prisma', 'Firebase'] },
   { name: { tr: 'Veritabanı', en: 'Databases' }, items: ['PostgreSQL', 'SQLite', 'SQL Server', 'Turso'] },
-  { name: { tr: 'Masaüstü ve oyun', en: 'Desktop & games' }, items: ['.NET', 'WPF', 'Tkinter', 'customtkinter', 'Godot', 'PyInstaller', 'Velopack', 'pynput', 'mss', 'Qt', 'FFmpeg'] },
-  { name: { tr: 'Yapay zekâ ve API', en: 'AI & APIs' }, items: ['Claude API', 'Google API', 'ONNX Runtime', 'whisper.cpp'] },
-  { name: { tr: 'Araçlar', en: 'Tooling' }, items: ['Docker', 'GitHub Actions', 'Render', 'pytest', 'CMake'] },
+  { name: { tr: 'Masaüstü ve oyun', en: 'Desktop & games' }, items: ['.NET', 'WPF', 'Tkinter', 'customtkinter', 'Godot', 'PyInstaller', 'Velopack', 'pynput', 'mss', 'Qt', 'FFmpeg', 'pywebview'] },
+  { name: { tr: 'Yapay zekâ ve API', en: 'AI & APIs' }, items: ['Claude API', 'Google API', 'ONNX Runtime', 'whisper.cpp', 'Gymnasium', 'NumPy', 'pandas'] },
+  { name: { tr: 'Araçlar', en: 'Tooling' }, items: ['Docker', 'GitHub Actions', 'Render', 'pytest', 'CMake', 'coverage.py', 'SonarQube', 'radon', 'networkx'] },
 ];
 
 // "Next.js 16", "SQLite FTS5" gibi sürüm/ek içeren adları tek ada indirir.

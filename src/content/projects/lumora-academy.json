@@ -1,6 +1,6 @@
 {
   "name": "Lumora Academy",
-  "order": 10,
+  "order": 11,
   "status": "development",
   "category": { "tr": "Eğitim", "en": "Education" },
   "tagline": {
