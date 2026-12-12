@@ -1,0 +1,141 @@
+{
+  "name": "AwakenFit",
+  "order": 10,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Spor uygulaması",
+    "en": "Fitness app"
+  },
+  "tagline": {
+    "tr": "Gerçek antrenmanlarını bir RPG karakterinin gelişimine çeviren spor uygulaması.",
+    "en": "A fitness app that turns your real workouts into the growth of an RPG character."
+  },
+  "description": {
+    "tr": "Fitness, koşu, bisiklet ya da halı saha; bir antrenmanı kaydettiğinde XP kazanıp seviye atlarsın. Yaptığın hareketler karakterinin statlarını büyütür: ağır squat Gücü, uzun koşu Dayanıklılığı, esneme Esnekliği artırır. Karakterin görünüşü de antrenmana göre değişir, güç arttıkça kaslar belirginleşir. Kapılar gerçek antrenmanla açılır, rütbe sadece sınavla yükselir. Ekipman, market, savaş, görevler, arkadaşlar ve sohbet de var. Bütün hesaplar sunucuda yapılır, istemcinin gönderdiği XP'ye güvenilmez ve şüpheli kayıtlar incelemeye düşer. Oyun dengesindeki her sayı yönetim panelinden değiştirilebilir. Web'de çalışır, Android'de aynı arayüzü açan bir APK olarak kurulur.",
+    "en": "Log a workout, whether it's lifting, running, cycling or five-a-side football, and you earn XP and level up. Your exercises grow your character's stats: heavy squats raise Strength, long runs raise Endurance, stretching raises Flexibility. The character's look follows your training too, so muscles show more as Strength goes up. Gates open only with real training, and rank goes up only by passing an exam. There's also gear, a market, battles, quests, friends and chat. Every calculation runs on the server, XP sent by the client is never trusted, and suspicious entries go to review. Every number in the game balance can be changed from the admin panel. It runs on the web and installs on Android as an APK that opens the same interface."
+  },
+  "features": {
+    "tr": [
+      "Set, tekrar, ağırlık, RPE ve süper setle antrenman kaydı; çevrimdışı kayıt",
+      "XP, seviye, 9 stat, puan dağıtma, rekorlar ve kas haritası",
+      "three.js ile 3D karakter: vücut, yüz, saç, kıyafet; statlara göre değişen görünüm ve fotoğraf modu",
+      "Ekipman, sandıklar, +10'a kadar güçlendirme, yoldaşlar ve gerçek parasız market",
+      "Kapılar, haftalık boss, rütbe sınavı, sınıflar ve yetenek ağacı",
+      "Günlük ve haftalık görevler, seri, başarımlar, görev zincirleri ve haftalık rapor",
+      "Arkadaşlar, QR ve davet kodu, anlık sohbet, akış ve paylaşım kartı",
+      "Loncalar, liderlik tabloları, sezonlar ve etkinlikler",
+      "Her şeyin ayarlandığı yönetim paneli ve denetim kaydı",
+      "Web, PWA ve Android APK; temalar ve renk körlüğü dostu palet"
+    ],
+    "en": [
+      "Workout logging with sets, reps, weight, RPE and supersets; works offline",
+      "XP, levels, 9 stats, point allocation, records and a muscle map",
+      "A 3D character built with three.js: body, face, hair, outfits, a look that follows your stats and a photo mode",
+      "Gear, chests, upgrades up to +10, companions and a market with no real-money purchases",
+      "Gates, a weekly boss, rank exams, classes and a skill tree",
+      "Daily and weekly quests, streaks, achievements, quest chains and a weekly report",
+      "Friends, QR and invite codes, live chat, a feed and share cards",
+      "Guilds, leaderboards, seasons and events",
+      "An admin panel that controls everything, with an audit log",
+      "Web, PWA and Android APK; themes and a colorblind-friendly palette"
+    ]
+  },
+  "tech": [
+    "C#",
+    "ASP.NET Core 8",
+    "Entity Framework Core",
+    "PostgreSQL",
+    "SignalR",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "three.js",
+    "Capacitor",
+    "Docker",
+    "Render"
+  ],
+  "repo": "highlvmami/AwakenFit",
+  "links": [
+    {
+      "label": {
+        "tr": "Siteye git",
+        "en": "Visit site"
+      },
+      "url": "https://awakenfit.onrender.com"
+    }
+  ],
+  "accent": "#0ea5e9",
+  "icon": "🏋️",
+  "screenshots": [
+    {
+      "src": "/projects/awakenfit-home.webp",
+      "alt": {
+        "tr": "Ana sayfa: avcı paneli, günün görevleri, seri, rütbe ve haftanın boss'u",
+        "en": "Home: the hunter panel, today's quests, streak, rank and the weekly boss"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-character-editor.webp",
+      "alt": {
+        "tr": "3D karakter düzenleyici: vücut, yüz, saç ve kıyafetler",
+        "en": "3D character editor: body, face, hair and outfits"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-logger.webp",
+      "alt": {
+        "tr": "Antrenman kaydı: set, tekrar, ağırlık ve RPE",
+        "en": "Workout logger: sets, reps, weight and RPE"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-inventory.webp",
+      "alt": {
+        "tr": "Envanter: takılan eşyalar karakterin üstünde görünür",
+        "en": "Inventory: equipped items show on the character"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-battle-replay.webp",
+      "alt": {
+        "tr": "Savaş sunucuda hesaplanır, burada adım adım oynatılır",
+        "en": "Battles are computed on the server and replayed step by step"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-muscle-map.webp",
+      "alt": {
+        "tr": "Kas haritası: haftalık yük ve yorgunluk",
+        "en": "Muscle map: weekly load and fatigue"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-achievements.webp",
+      "alt": {
+        "tr": "Rozet duvarı: bronz, gümüş, altın kademeler ve gizli başarımlar",
+        "en": "Badge wall: bronze, silver and gold tiers plus hidden achievements"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-chat.webp",
+      "alt": {
+        "tr": "Sohbet: \"yazıyor...\" ve \"Görüldü\" anlık gelir",
+        "en": "Chat: \"typing...\" and \"Seen\" arrive live"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-mobil.webp",
+      "alt": {
+        "tr": "Telefonda günlük ve haftalık görevler",
+        "en": "Daily and weekly quests on a phone"
+      },
+      "portrait": true
+    }
+  ],
+  "note": {
+    "tr": "Ücretsiz sunucuda çalıştığı için uzun süre ziyaret edilmezse ilk açılış 30-50 saniye sürebilir.",
+    "en": "Runs on a free server, so the first visit after a quiet period can take 30-50 seconds."
+  }
+}

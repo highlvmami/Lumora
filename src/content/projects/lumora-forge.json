@@ -1,6 +1,6 @@
 {
   "name": "Lumora Forge",
-  "order": 10,
+  "order": 13,
   "status": "development",
   "category": { "tr": "Yapay zeka", "en": "AI" },
   "tagline": {
