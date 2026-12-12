@@ -1,0 +1,112 @@
+{
+  "name": "PackWhisper",
+  "order": 11,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Ağ eğitimi",
+    "en": "Networking education"
+  },
+  "tagline": {
+    "tr": "Bilgisayarın gerçek ağ trafiğini ders kitabındaki çizimler gibi gösteren öğrenci dostu ağ laboratuvarı.",
+    "en": "A student-friendly network lab that draws your computer's real traffic like the figures in a textbook."
+  },
+  "description": {
+    "tr": "Bilgisayarın gerçek ağ trafiğini yakalar ya da bir .pcap dosyasını açar ve Kurose & Ross'taki çizimler gibi gösterir. Bir siteye girdiğinde TCP el sıkışmasını istemci ile sunucu arasında oklarla, bir paketin katmanlarını iç içe bir soğan gibi görürsün; bir alana tıklayınca hex görünümünde ilgili baytlar yanar. \"Bu ne demek?\" paneli her alanın ne işe yaradığını sade Türkçeyle ve kitabın hangi bölümünde anlatıldığıyla birlikte yazar. Laboratuvar kipinde TCP tıkanıklık denetimi, Go-Back-N ve Selective Repeat, Dijkstra ve Bellman-Ford yönlendirme, NAT ve CSMA/CD simülasyonlarını adım adım denersin. Paket içeriği hiçbir yere kaydedilmez, telemetri yoktur. 0,7 MB'lık kurulum sihirbazıyla kurulur ve kendini günceller.",
+    "en": "It captures your computer's real network traffic or opens a .pcap file and shows it like the figures in Kurose & Ross. When you visit a site you see the TCP handshake as arrows between client and server and a packet's layers nested like an onion; click a field and its bytes light up in the hex view. The \"What does this mean?\" panel explains each field in plain language and names the book chapter that covers it. In lab mode you can try TCP congestion control, Go-Back-N and Selective Repeat, Dijkstra and Bellman-Ford routing, NAT and CSMA/CD simulations step by step. Packet contents are never saved and there's no telemetry. It installs with a 0.7 MB setup wizard and updates itself."
+  },
+  "features": {
+    "tr": [
+      "Npcap ile canlı yakalama ya da sürükle-bırak .pcap / .pcapng açma",
+      "Ders kitabı tarzı ok diyagramı, paket soğanı ve birbirine bağlı hex görünümü",
+      "Her alan için \"Bu ne demek?\" açıklaması ve Kurose & Ross bölüm referansı",
+      "TCP, DNS, TLS, QUIC, HTTP, ARP, ICMP ve DHCP çözümleme; yeniden gönderim ve RTT işaretleme",
+      "Her bağlantının yanında onu açan uygulamanın adı ve simgesi",
+      "Seq/ACK grafiği, hız grafiği, dünya haritası ve site açılış süresi analizi",
+      "Laboratuvar: Tahoe, Reno, CUBIC, Go-Back-N, Selective Repeat, link state ve distance vector",
+      "Wireshark tarzı filtreler, Ctrl+K komut paleti, sağ tık menüleri ve renklendirme kuralları",
+      "pcapng dışa aktarma, yer işaretleri ve tek dosyalık oturum kaydı",
+      "Koyu ve açık tema, Türkçe ve İngilizce arayüz, otomatik güncelleme"
+    ],
+    "en": [
+      "Live capture with Npcap, or drag and drop .pcap / .pcapng files",
+      "Textbook-style arrow diagrams, a packet onion and a linked hex view",
+      "A \"What does this mean?\" explanation for every field, with a Kurose & Ross chapter reference",
+      "TCP, DNS, TLS, QUIC, HTTP, ARP, ICMP and DHCP decoding; retransmissions and RTT flagged",
+      "The name and icon of the app that opened each connection",
+      "Seq/ACK graph, throughput graph, world map and page load timing analysis",
+      "Lab: Tahoe, Reno, CUBIC, Go-Back-N, Selective Repeat, link state and distance vector",
+      "Wireshark-style filters, a Ctrl+K command palette, context menus and coloring rules",
+      "pcapng export, bookmarks and single-file session saves",
+      "Dark and light themes, Turkish and English UI, automatic updates"
+    ]
+  },
+  "tech": [
+    "C#",
+    ".NET 8",
+    "WPF",
+    "WebView2",
+    "ASP.NET Core",
+    "SignalR",
+    "SharpPcap",
+    "SQLite",
+    "TypeScript",
+    "Vite"
+  ],
+  "repo": "highlvmami/PackWhisper",
+  "links": [
+    {
+      "label": {
+        "tr": "Windows için indir",
+        "en": "Download for Windows"
+      },
+      "url": "https://github.com/highlvmami/PackWhisper/releases/latest/download/PackWhisper-Setup.exe"
+    }
+  ],
+  "accent": "#10b981",
+  "icon": "📡",
+  "screenshots": [
+    {
+      "src": "/projects/packwhisper-arrows.webp",
+      "alt": {
+        "tr": "Ok diyagramı: el sıkışmadan kapanışa bir HTTP bağlantısı",
+        "en": "Arrow diagram: an HTTP connection from handshake to close"
+      }
+    },
+    {
+      "src": "/projects/packwhisper-onion.webp",
+      "alt": {
+        "tr": "Paket soğanı ve hex: alan ve baytlar birlikte vurgulanır",
+        "en": "Packet onion and hex: fields and bytes highlight together"
+      }
+    },
+    {
+      "src": "/projects/packwhisper-packets.webp",
+      "alt": {
+        "tr": "Paket listesi: filtre, olay rozetleri ve zaman çizelgesi",
+        "en": "Packet list: filters, event badges and a timeline"
+      }
+    },
+    {
+      "src": "/projects/packwhisper-light.webp",
+      "alt": {
+        "tr": "Açık tema",
+        "en": "Light theme"
+      }
+    },
+    {
+      "src": "/projects/packwhisper-palette.webp",
+      "alt": {
+        "tr": "Komut paleti: Ctrl+K ile her komuta ulaş",
+        "en": "Command palette: reach any command with Ctrl+K"
+      }
+    },
+    {
+      "src": "/projects/packwhisper-context-menu.webp",
+      "alt": {
+        "tr": "Sağ tık menüsü: filtre olarak uygula, yer işareti, kopyala",
+        "en": "Context menu: apply as filter, bookmark, copy"
+      }
+    }
+  ]
+}

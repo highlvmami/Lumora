@@ -1,0 +1,110 @@
+{
+  "name": "DeskPaws",
+  "order": 12,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Masaüstü",
+    "en": "Desktop"
+  },
+  "tagline": {
+    "tr": "Windows masaüstünde yaşayan, ikonlara ve pencerelere tırmanan pixel-art evcil hayvanlar.",
+    "en": "Pixel-art pets that live on your Windows desktop and climb your icons and windows."
+  },
+  "description": {
+    "tr": "Masaüstüne küçük pixel-art dostlar getiren bir Windows uygulaması. Görev çubuğunun üstünde dolaşırlar, ikonların ve pencerelerin üst kenarlarına zıplarlar, üstünde durdukları pencereyi sürüklersen onlar da gelir. Kedi beş renkte geliyor; köpek, tilki, penguen, ejderha gibi 20'den fazla hayvan daha var ve aynı anda 6 tanesi masaüstünde olabilir. Onları sevip besleyebilir, isim verip süsleyebilirsin; asla hastalanmaz ya da kaçmazlar. Şeffaf bir katmanda çalıştığı için hayvanın dışındaki her yer tıklanabilir kalır. Hayvanlar kod yazmadan, tek dosyalık paketlerle eklenir ve online galeride paylaşılır. Telemetri yok, kurulum sihirbazıyla kurulur ve kendini günceller.",
+    "en": "A Windows app that brings little pixel-art friends to your desktop. They wander along the taskbar, jump onto icons and the top edges of windows, and ride along when you drag the window they're sitting on. The cat comes in five colors, and there are more than 20 other animals such as a dog, fox, penguin and dragon, with up to 6 on screen at once. You can pet them, feed them, name them and dress them up; they never get sick or run away. It runs on a transparent layer, so everything outside the animal stays clickable. Animals are added without code, as single-file packs, and shared in an online gallery. No telemetry; it installs with a setup wizard and updates itself."
+  },
+  "features": {
+    "tr": [
+      "Görev çubuğu, ikonlar ve pencere kenarları üzerinde yükseklik algısıyla gezinme",
+      "Sürükle, fırlat, sev; tıklayınca türe özel tepki",
+      "Açlık, mutluluk ve enerji; besleme, oyun, uyku, aksesuar ve renk seçimi",
+      "Pomodoro odak modu, notlar, hatırlatıcılar ve iCal takvim",
+      "Gece uyur, müzik çalınca dans eder, imleci kovalar, monitörler arasında gezer",
+      "Günlük görevler, 65 başarım, mağaza ve paylaşılabilir profil kartı",
+      "Kod yazmadan hayvan paketi yapma ve online galeride paylaşma",
+      "İsteğe bağlı hesap ve bulut yedek",
+      "Türkçe, İngilizce, Almanca ve İspanyolca arayüz",
+      "Kurulum sihirbazı, portable sürüm ve sessiz otomatik güncelleme"
+    ],
+    "en": [
+      "Moves across the taskbar, icons and window edges with a sense of height",
+      "Drag, throw and pet them; each species reacts in its own way",
+      "Hunger, happiness and energy; feeding, play, sleep, accessories and colors",
+      "Pomodoro focus mode, notes, reminders and iCal calendar",
+      "They sleep at night, dance to music, chase the cursor and walk across monitors",
+      "Daily quests, 65 achievements, a shop and a shareable profile card",
+      "Make animal packs without code and share them in the online gallery",
+      "Optional account and cloud backup",
+      "Turkish, English, German and Spanish UI",
+      "Setup wizard, portable build and silent automatic updates"
+    ]
+  },
+  "tech": [
+    "TypeScript",
+    "Electron",
+    "React",
+    "Vite",
+    "Zustand",
+    "i18next",
+    "Supabase",
+    "Vitest"
+  ],
+  "repo": "highlvmami/DeskPaws",
+  "links": [
+    {
+      "label": {
+        "tr": "Windows için indir",
+        "en": "Download for Windows"
+      },
+      "url": "https://github.com/highlvmami/DeskPaws/releases/latest/download/DeskPaws-Setup.exe"
+    }
+  ],
+  "accent": "#ec4899",
+  "icon": "🐾",
+  "screenshots": [
+    {
+      "src": "/projects/deskpaws-desktop.webp",
+      "alt": {
+        "tr": "Örnek masaüstü: kediler görev çubuğunda geziyor, pencerenin üstünde uyuyor; sağ altta hızlı menü",
+        "en": "Sample desktop: cats walk on the taskbar and nap on a window; quick menu in the bottom right"
+      }
+    },
+    {
+      "src": "/projects/deskpaws-cats.webp",
+      "alt": {
+        "tr": "Beş renk kedi: turuncu tekir, siyah, smokin, gri ve calico",
+        "en": "Five cat colors: orange tabby, black, tuxedo, grey and calico"
+      }
+    },
+    {
+      "src": "/projects/deskpaws-scenes.webp",
+      "alt": {
+        "tr": "Pencereye tırmanma, çöp kutusunu karıştırma, imleci kovalama",
+        "en": "Climbing windows, digging through the bin, chasing the cursor"
+      }
+    },
+    {
+      "src": "/projects/deskpaws-friends.webp",
+      "alt": {
+        "tr": "Bütün ekip: köpekten ejderhaya 20'den fazla hayvan",
+        "en": "The whole crew: more than 20 animals from dogs to dragons"
+      }
+    },
+    {
+      "src": "/projects/deskpaws-control-dark.webp",
+      "alt": {
+        "tr": "Kontrol paneli: günlük görevler, günlük hediye ve başarımlar",
+        "en": "Control panel: daily quests, daily gift and achievements"
+      }
+    },
+    {
+      "src": "/projects/deskpaws-control-light.webp",
+      "alt": {
+        "tr": "Açık temada mağaza ve bir hayvanın profili",
+        "en": "The shop and a pet's profile in the light theme"
+      }
+    }
+  ]
+}
