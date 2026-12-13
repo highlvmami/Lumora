@@ -12,17 +12,17 @@
     "en": "A fitness app that turns your real workouts into the growth of an RPG character."
   },
   "description": {
-    "tr": "Fitness, koşu, bisiklet ya da halı saha; bir antrenmanı kaydettiğinde XP kazanıp seviye atlarsın. Yaptığın hareketler karakterinin statlarını büyütür: ağır squat Gücü, uzun koşu Dayanıklılığı, esneme Esnekliği artırır. Karakterin görünüşü de antrenmana göre değişir, güç arttıkça kaslar belirginleşir. Kapılar gerçek antrenmanla açılır, rütbe sadece sınavla yükselir. Ekipman, market, savaş, görevler, arkadaşlar ve sohbet de var. Bütün hesaplar sunucuda yapılır, istemcinin gönderdiği XP'ye güvenilmez ve şüpheli kayıtlar incelemeye düşer. Oyun dengesindeki her sayı yönetim panelinden değiştirilebilir. Web'de çalışır, Android'de aynı arayüzü açan bir APK olarak kurulur.",
-    "en": "Log a workout, whether it's lifting, running, cycling or five-a-side football, and you earn XP and level up. Your exercises grow your character's stats: heavy squats raise Strength, long runs raise Endurance, stretching raises Flexibility. The character's look follows your training too, so muscles show more as Strength goes up. Gates open only with real training, and rank goes up only by passing an exam. There's also gear, a market, battles, quests, friends and chat. Every calculation runs on the server, XP sent by the client is never trusted, and suspicious entries go to review. Every number in the game balance can be changed from the admin panel. It runs on the web and installs on Android as an APK that opens the same interface."
+    "tr": "Fitness, koşu, bisiklet ya da halı saha; bir antrenmanı kaydettiğinde XP kazanıp seviye atlarsın. Yaptığın hareketler karakterinin statlarını büyütür: ağır squat Gücü, uzun koşu Dayanıklılığı, esneme Esnekliği artırır. Karakter gerçekçi bir 3D gövde modeliyle çizilir ve görünüşü antrenmana göre değişir, güç arttıkça kaslar belirginleşir. Kıyafet ve zırh vücuda oturur, hazır kostümler seviye ve rütbeyle açılır. Zindanlar F'den S'ye sınıflara ayrılır ve gerçek antrenmanla açılır, rütbe sadece sınavla yükselir. Ekipman, koleksiyon, market, görevler, haftalık plan, arkadaşlar ve sohbet de var. Bütün hesaplar sunucuda yapılır, istemcinin gönderdiği XP'ye güvenilmez ve şüpheli kayıtlar incelemeye düşer. Oyun dengesindeki her sayı yönetim panelinden değiştirilebilir. Web'de çalışır, Android'de aynı arayüzü açan bir APK olarak kurulur.",
+    "en": "Log a workout, whether it's lifting, running, cycling or five-a-side football, and you earn XP and level up. Your exercises grow your character's stats: heavy squats raise Strength, long runs raise Endurance, stretching raises Flexibility. The character is drawn with a realistic 3D body model and its look follows your training, so muscles show more as Strength goes up. Clothes and armor fit the body, and preset costumes unlock with level and rank. Dungeons are split into classes from F to S and open only with real training, and rank goes up only by passing an exam. There's also gear, a collection, a market, quests, a weekly plan, friends and chat. Every calculation runs on the server, XP sent by the client is never trusted, and suspicious entries go to review. Every number in the game balance can be changed from the admin panel. It runs on the web and installs on Android as an APK that opens the same interface."
   },
   "features": {
     "tr": [
       "Set, tekrar, ağırlık, RPE ve süper setle antrenman kaydı; çevrimdışı kayıt",
       "XP, seviye, 9 stat, puan dağıtma, rekorlar ve kas haritası",
-      "three.js ile 3D karakter: vücut, yüz, saç, kıyafet; statlara göre değişen görünüm ve fotoğraf modu",
-      "Ekipman, sandıklar, +10'a kadar güçlendirme, yoldaşlar ve gerçek parasız market",
-      "Kapılar, haftalık boss, rütbe sınavı, sınıflar ve yetenek ağacı",
-      "Günlük ve haftalık görevler, seri, başarımlar, görev zincirleri ve haftalık rapor",
+      "three.js ile gerçekçi 3D karakter: erkek ve kadın gövdesi, vücuda oturan kıyafet ve zırh, 11 hazır kostüm ve fotoğraf modu",
+      "Her eşyanın kendi çizimi; sandıklar, +10'a kadar güçlendirme, yoldaşlar, koleksiyon ve gerçek parasız market",
+      "F'den S'ye zindanlar (üç dalga ve boss), haftalık boss, rütbe sınavı, sınıflar ve yetenek ağacı",
+      "Günlük ve haftalık görevler, seri, madalyalar, görev zincirleri, haftalık plan önerisi ve rapor",
       "Arkadaşlar, QR ve davet kodu, anlık sohbet, akış ve paylaşım kartı",
       "Loncalar, liderlik tabloları, sezonlar ve etkinlikler",
       "Her şeyin ayarlandığı yönetim paneli ve denetim kaydı",
@@ -31,10 +31,10 @@
     "en": [
       "Workout logging with sets, reps, weight, RPE and supersets; works offline",
       "XP, levels, 9 stats, point allocation, records and a muscle map",
-      "A 3D character built with three.js: body, face, hair, outfits, a look that follows your stats and a photo mode",
-      "Gear, chests, upgrades up to +10, companions and a market with no real-money purchases",
-      "Gates, a weekly boss, rank exams, classes and a skill tree",
-      "Daily and weekly quests, streaks, achievements, quest chains and a weekly report",
+      "A realistic 3D character built with three.js: male and female bodies, clothes and armor that fit, 11 preset costumes and a photo mode",
+      "Every item has its own artwork; chests, upgrades up to +10, companions, a collection and a market with no real-money purchases",
+      "Dungeons from F to S (three waves and a boss), a weekly boss, rank exams, classes and a skill tree",
+      "Daily and weekly quests, streaks, medals, quest chains, a weekly plan suggestion and a report",
       "Friends, QR and invite codes, live chat, a feed and share cards",
       "Guilds, leaderboards, seasons and events",
       "An admin panel that controls everything, with an audit log",
@@ -72,22 +72,22 @@
     {
       "src": "/projects/awakenfit-home.webp",
       "alt": {
-        "tr": "Ana sayfa: avcı paneli, günün görevleri, seri, rütbe ve haftanın boss'u",
-        "en": "Home: the hunter panel, today's quests, streak, rank and the weekly boss"
+        "tr": "Ana sayfa: canlı 3D karakter, günün görevleri, seri, rütbe ve haftanın boss'u",
+        "en": "Home: the live 3D character, today's quests, streak, rank and the weekly boss"
       }
     },
     {
       "src": "/projects/awakenfit-character-editor.webp",
       "alt": {
-        "tr": "3D karakter düzenleyici: vücut, yüz, saç ve kıyafetler",
-        "en": "3D character editor: body, face, hair and outfits"
+        "tr": "Karakter düzenleyici: gerçekçi gövde modeli, erkek ve kadın gövdesi, vücut ayarları",
+        "en": "Character editor: realistic body model, male and female bodies, body sliders"
       }
     },
     {
-      "src": "/projects/awakenfit-logger.webp",
+      "src": "/projects/awakenfit-dungeons.webp",
       "alt": {
-        "tr": "Antrenman kaydı: set, tekrar, ağırlık ve RPE",
-        "en": "Workout logger: sets, reps, weight and RPE"
+        "tr": "Zindanlar: F'den S'ye sınıflar, her zindanın kendi sahnesi ve canavarları",
+        "en": "Dungeons: classes from F to S, each with its own scene and monsters"
       }
     },
     {
@@ -98,6 +98,13 @@
       }
     },
     {
+      "src": "/projects/awakenfit-collection.webp",
+      "alt": {
+        "tr": "Koleksiyon: açılan eşya ve kostümler renkli, kalanlar gri",
+        "en": "Collection: unlocked items and costumes in color, the rest in grey"
+      }
+    },
+    {
       "src": "/projects/awakenfit-battle-replay.webp",
       "alt": {
         "tr": "Savaş sunucuda hesaplanır, burada adım adım oynatılır",
@@ -105,17 +112,24 @@
       }
     },
     {
-      "src": "/projects/awakenfit-muscle-map.webp",
+      "src": "/projects/awakenfit-plan.webp",
       "alt": {
-        "tr": "Kas haritası: haftalık yük ve yorgunluk",
-        "en": "Muscle map: weekly load and fatigue"
+        "tr": "Haftalık plan: antrenman günü sayısına göre program önerisi",
+        "en": "Weekly plan: a program suggestion based on how many days you train"
+      }
+    },
+    {
+      "src": "/projects/awakenfit-logger.webp",
+      "alt": {
+        "tr": "Antrenman kaydı: set, tekrar, ağırlık ve RPE",
+        "en": "Workout logger: sets, reps, weight and RPE"
       }
     },
     {
       "src": "/projects/awakenfit-achievements.webp",
       "alt": {
-        "tr": "Rozet duvarı: bronz, gümüş, altın kademeler ve gizli başarımlar",
-        "en": "Badge wall: bronze, silver and gold tiers plus hidden achievements"
+        "tr": "Rozet duvarı: bronz, gümüş, altın madalyalar ve gizli başarımlar",
+        "en": "Badge wall: bronze, silver and gold medals plus hidden achievements"
       }
     },
     {
