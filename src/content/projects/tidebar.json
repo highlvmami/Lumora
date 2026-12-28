@@ -1,0 +1,72 @@
+{
+  "name": "Tidebar",
+  "order": 15,
+  "featured": true,
+  "status": "development",
+  "category": {
+    "tr": "Masaüstü",
+    "en": "Desktop"
+  },
+  "tagline": {
+    "tr": "Windows için dinamik ada, akıllı dock ve gelgit gibi açılıp kapanan yan panellerden oluşan masaüstü arayüzü.",
+    "en": "A Windows desktop layer with a dynamic island, a smart dock and side panels that open and close like the tide."
+  },
+  "description": {
+    "tr": "Windows'un kabuğunu değiştirmeden üstünde ayrı bir katman olarak çalışan bir masaüstü arayüzü: üstte dinamik ada, altta imleç yaklaşınca büyüyen dock, solda ve sağda açılır paneller. Adada müzik, takvim, ders programı, sayaçlar, pano geçmişi ve dosya rafı durur. Başlat menüsündeki tek arama uygulama ve dosya bulur, \"parlaklığı 40 yap\" gibi komutları anlar. Kurallar saate, Wi-Fi'ye ya da uygulamaya göre komut çalıştırır, on bir tema ve tema stüdyosu var. Her özellik ayarlardan tek tek açılıp kapatılır. Ayrı bir bekçi süreç acil çıkış kısayolunu dinler, Tidebar çökerse görev çubuğunu geri getirir. Altı aşamanın özellikleri yazıldı; henüz indirilecek sürüm yok, kaynak koddan derleniyor.",
+    "en": "A desktop layer that runs on top of Windows without replacing its shell: a dynamic island at the top, a dock that grows as the cursor gets close, and panels that slide out on the left and right. The island holds music, the calendar, a class schedule, timers, clipboard history and a file shelf. A single search in the Start menu finds apps and files and understands commands like \"set brightness to 40\". Rules run commands based on time, Wi-Fi or the app in use, and there are eleven themes plus a theme studio. Every feature can be turned on or off on its own. A separate watchdog process listens for the emergency exit shortcut and brings the taskbar back if Tidebar crashes. Six stages of features are written; there's no download yet, so for now it's built from source."
+  },
+  "features": {
+    "tr": [
+      "Dinamik ada: müzik, takvim, ders programı, dünya saatleri, sayaçlar, pano geçmişi, dosya rafı ve iki mini oyun",
+      "Altta, solda ya da sağda duran, dalga gibi büyüyen dock",
+      "Liste, ızgara ya da tam ekran Başlat menüsü ve hızlı ayarlar",
+      "Yan paneller: dosyalar, GitHub katkı haritası, kod parçacıkları, notlar ve ortam sesleri",
+      "Uygulama, dosya ve komut anlayan tek arama",
+      "Saate, Wi-Fi'ye, kulaklığa ya da pile göre çalışan kurallar ve profiller",
+      "On bir tema, tema stüdyosu, sahneler ve odak modu",
+      "Claude ve Gemini kullanım paneli",
+      "JSON dosyasıyla eklenti yazma ve yerel komut satırı",
+      "Acil çıkış bekçisi ve hile korumalı oyunlarda riskli modülleri kapatma"
+    ],
+    "en": [
+      "Dynamic island: music, calendar, class schedule, world clocks, timers, clipboard history, a file shelf and two mini games",
+      "A dock at the bottom, left or right with icons that grow like a wave",
+      "A Start menu as a list, grid or full screen, plus quick settings",
+      "Side panels: files, a GitHub contribution map, code snippets, notes and ambient sounds",
+      "One search that understands apps, files and commands",
+      "Rules and profiles triggered by time, Wi-Fi, headphones or battery",
+      "Eleven themes, a theme studio, scenes and a focus mode",
+      "A Claude and Gemini usage panel",
+      "Plugins from a JSON file and a local command line",
+      "An emergency exit watchdog, and risky modules turn off when anti-cheat games run"
+    ]
+  },
+  "tech": [
+    "C#",
+    ".NET 10",
+    "WPF",
+    "Velopack",
+    "xUnit"
+  ],
+  "repo": "highlvmami/Tidebar",
+  "links": [],
+  "accent": "#0891b2",
+  "icon": "🌊",
+  "screenshots": [
+    {
+      "src": "/projects/tidebar-masaustu.webp",
+      "alt": {
+        "tr": "Yapışkan not, tema stüdyosu ve sağ panel",
+        "en": "A sticky note, the theme studio and the right panel"
+      }
+    },
+    {
+      "src": "/projects/tidebar-ada.webp",
+      "alt": {
+        "tr": "Dinamik ada: yan yana iki iş, müzik sekmesi ve sistem sekmesi",
+        "en": "Dynamic island: two tasks side by side, the music tab and the system tab"
+      },
+      "portrait": true
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "Zelvo",
+  "order": 13,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Tarayıcı",
+    "en": "Browser"
+  },
+  "tagline": {
+    "tr": "Windows için hızlı, gizlilik odaklı ve baştan sona özelleştirilebilen web tarayıcısı.",
+    "en": "A fast, privacy-focused and fully customizable web browser for Windows."
+  },
+  "description": {
+    "tr": "Electron ve TypeScript ile yazılmış bir masaüstü web tarayıcısı. Bütün özellikleri ücretsiz ve sınırsız; ücretli API, kota, API anahtarı ya da yapay zekâ özelliği yok. Arama her zaman doğrudan Google'ın kendi sayfasında yapılır, ama sonuçların üstüne filtre çubuğu ve Okul, İş, Genel gibi arama modları eklenir. Sekme grupları, dikey sekmeler, dört sayfaya kadar bölünmüş ekran, çalışma alanları ve Ctrl+K komut çubuğu var. Açılış şifresiyle veriler AES-256-GCM ile şifrelenebilir, şifre kasası iki adımlı giriş kodlarını ve sızıntı kontrolünü destekler. Yeni sekme, temalar, arka planlar, kartlar ve sekme görünümüyle baştan sona özelleştirilir. Kurulum dosyasıyla kurulur ve kendini günceller.",
+    "en": "A desktop web browser written in Electron and TypeScript. Every feature is free and unlimited, with no paid APIs, quotas, API keys or AI features. Search always runs on Google's own page, with a filter bar and search modes such as School, Work and General added on top of the results. It has tab groups, vertical tabs, split view with up to four pages, workspaces and a Ctrl+K command bar. A startup password can encrypt your data with AES-256-GCM, and the password vault supports two-step login codes and breach checks. The new tab page, themes, backgrounds, cards and tab look can all be customized. It installs with a setup file and updates itself."
+  },
+  "features": {
+    "tr": [
+      "Sekme grupları, ağaç görünümlü dikey sekmeler ve 4 sayfaya kadar bölünmüş ekran",
+      "Ctrl+K komut çubuğu: sekme, geçmiş, not, indirme ve okuma listesinde arama",
+      "Google sonuçlarında filtre çubuğu, Okul/İş/Genel arama modları ve reklam gizleme",
+      "Açılış şifresi ve isteğe bağlı AES-256-GCM veri şifreleme",
+      "Şifre kasası, iki adımlı giriş kodları ve sızıntı kontrolü",
+      "Yan panel, notlar, okuma modu, ekran görüntüsü düzenleyici ve sekmeyi video kaydetme",
+      "Temalar, hareketli arka planlar, sürüklenen kartlar ve birden çok ana ekran sayfası",
+      "Çalışma alanları, aynı sitede iki hesap ve siteyi uygulama gibi kurma",
+      "PDF birleştirme ve bölme, QR ile telefona gönderme, görev yöneticisi",
+      "Türkçe ve İngilizce arayüz, otomatik güncelleme"
+    ],
+    "en": [
+      "Tab groups, vertical tabs with a tree view and split view with up to 4 pages",
+      "Ctrl+K command bar that searches tabs, history, notes, downloads and the reading list",
+      "A filter bar on Google results, School/Work/General search modes and ad hiding",
+      "Startup password and optional AES-256-GCM data encryption",
+      "Password vault with two-step login codes and breach checks",
+      "Side panel, notes, reader mode, a screenshot editor and tab video recording",
+      "Themes, animated backgrounds, draggable cards and multiple home pages",
+      "Workspaces, two accounts on the same site and installing sites as apps",
+      "PDF merge and split, send to phone with QR, a task manager",
+      "Turkish and English UI, automatic updates"
+    ]
+  },
+  "tech": [
+    "TypeScript",
+    "Electron",
+    "esbuild",
+    "electron-builder",
+    "pdf-lib",
+    "sharp"
+  ],
+  "repo": "highlvmami/Zelvo",
+  "links": [
+    {
+      "label": {
+        "tr": "Windows için indir",
+        "en": "Download for Windows"
+      },
+      "url": "https://github.com/highlvmami/Zelvo/releases/latest"
+    },
+    {
+      "label": {
+        "tr": "Tanıtım sitesi",
+        "en": "Website"
+      },
+      "url": "https://highlvmami.github.io/Zelvo/"
+    }
+  ],
+  "accent": "#5b5fef",
+  "icon": "🌐",
+  "screenshots": [
+    {
+      "src": "/projects/zelvo-newtab.webp",
+      "alt": {
+        "tr": "Yeni sekme ve hızlı erişim",
+        "en": "New tab and quick access"
+      }
+    },
+    {
+      "src": "/projects/zelvo-split-groups.webp",
+      "alt": {
+        "tr": "Sekme grupları ve bölünmüş ekran",
+        "en": "Tab groups and split view"
+      }
+    },
+    {
+      "src": "/projects/zelvo-vertical-tabs.webp",
+      "alt": {
+        "tr": "Dikey sekmeler",
+        "en": "Vertical tabs"
+      }
+    },
+    {
+      "src": "/projects/zelvo-command-bar.webp",
+      "alt": {
+        "tr": "Ctrl+K komut çubuğu, arama filtresi ve engelleyici",
+        "en": "Ctrl+K command bar, search filter and blocker"
+      }
+    },
+    {
+      "src": "/projects/zelvo-side-panel.webp",
+      "alt": {
+        "tr": "Yan panel ve notlar",
+        "en": "Side panel and notes"
+      }
+    },
+    {
+      "src": "/projects/zelvo-screenshot-editor.webp",
+      "alt": {
+        "tr": "Ekran görüntüsü ve işaretleme",
+        "en": "Screenshot and markup"
+      }
+    },
+    {
+      "src": "/projects/zelvo-reader.webp",
+      "alt": {
+        "tr": "Okuma modu",
+        "en": "Reader mode"
+      }
+    },
+    {
+      "src": "/projects/zelvo-settings.webp",
+      "alt": {
+        "tr": "Ayarlar",
+        "en": "Settings"
+      }
+    }
+  ]
+}
