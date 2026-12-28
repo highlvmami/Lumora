@@ -1,0 +1,101 @@
+{
+  "name": "Bytropolis",
+  "order": 14,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Araç",
+    "en": "Tool"
+  },
+  "tagline": {
+    "tr": "Diskini yaşayan bir 3D şehir olarak gösteren disk alanı aracı: klasörler mahalle, dosyalar bina.",
+    "en": "A disk space tool that shows your drive as a living 3D city: folders are neighborhoods, files are buildings."
+  },
+  "description": {
+    "tr": "Bir sürücüyü ya da klasörü yönetici izni istemeden tarar ve 3D bir şehre çevirir; şehir tarama sürerken yükselir. Bir binanın taban alanı dosyanın diskte kapladığı yerdir, her dosya türünün kendi bina biçimi vardır. Yeni dosya inşaatla yükselir, silinen yıkılır, taşınan yeni mahallesine uçar. Zaman makinesi diskin nasıl değiştiğini oynatır ve ne zaman dolacağını tahmin eder. Temizlikte binalar sepete konur, gözden geçirilir ve Geri Dönüşüm Kutusu'na gönderilir; Bytropolis kalıcı silme yapamaz, Windows ve program klasörleri yasak bölgedir. İçeriğe bakan kopya bulucu ve en az riskliden başlayan temizlik sihirbazı da var. Dosya adları ve disk verisi bilgisayardan çıkmaz, telemetri yoktur.",
+    "en": "It scans a drive or folder without administrator rights and turns it into a 3D city that rises while the scan is still running. A building's footprint is the space the file takes on disk, and each file type has its own kind of building. New files rise with construction, deleted ones are demolished and moved ones fly to their new neighborhood. A time machine replays how the disk changed and predicts when it will fill up. For cleanup, buildings go into a basket, get reviewed and are sent to the Recycle Bin; Bytropolis can't delete permanently, and Windows and program folders are off-limits. There's also a content-based duplicate finder and a cleanup wizard that starts with the least risky files. File names and disk data never leave your computer and there's no telemetry."
+  },
+  "features": {
+    "tr": [
+      "Yönetici izni istemeden tarama, şehir tarama sürerken yükselir",
+      "Dosya türüne göre bina biçimi; türe, yaşa, boyuta ya da silinebilirliğe göre renk",
+      "Arama, filtreler, en büyük dosya listeleri, mini harita, 2D plan ve sokakta yürüyüş",
+      "Sepet, Geri Dönüşüm Kutusu'na gönderme, geri alma ve yasak bölgeler; kalıcı silme yok",
+      "SHA-256 ile içeriğe bakan kopya bulucu ve temizlik sihirbazı",
+      "Zaman makinesi: diskin değişimini oynatma ve dolma tahmini",
+      "Gece ve gündüz, sekiz şehir teması, fotoğraf modu ve paylaşılabilir şehir kartı",
+      "Araba sürme, drone turu ve turu video olarak kaydetme",
+      "PDF ya da Excel rapor, disk dolmadan uyarı ve haftalık özet",
+      "Türkçe ve İngilizce, açık ve koyu tema, klavye ve ekran okuyucu desteği"
+    ],
+    "en": [
+      "Scans without administrator rights; the city rises while the scan runs",
+      "Building shapes by file type; colors by type, age, size or how safe it is to delete",
+      "Search, filters, largest-file lists, a minimap, a 2D plan and a street-level walk",
+      "A basket, sending to the Recycle Bin, undo and protected zones; no permanent deletes",
+      "A content-based duplicate finder using SHA-256 and a cleanup wizard",
+      "Time machine: replay how the disk changed and predict when it fills up",
+      "Day and night, eight city themes, a photo mode and a shareable city card",
+      "Drive a car, take a drone tour and record the tour as a video",
+      "PDF or Excel reports, low-space warnings and a weekly summary",
+      "Turkish and English, light and dark themes, keyboard and screen reader support"
+    ]
+  },
+  "tech": [
+    "C#",
+    ".NET 10",
+    "WPF",
+    "WebView2",
+    "three.js",
+    "TypeScript",
+    "Vite",
+    "SQLite",
+    "Velopack"
+  ],
+  "repo": "highlvmami/Bytropolis",
+  "links": [
+    {
+      "label": {
+        "tr": "Windows için indir",
+        "en": "Download for Windows"
+      },
+      "url": "https://github.com/highlvmami/Bytropolis/releases/latest"
+    }
+  ],
+  "accent": "#f59e0b",
+  "icon": "🏙️",
+  "screenshots": [
+    {
+      "src": "/projects/bytropolis-city.webp",
+      "alt": {
+        "tr": "Seçili bina ve bilgi kartı",
+        "en": "A selected building and its info card"
+      }
+    },
+    {
+      "src": "/projects/bytropolis-growth.webp",
+      "alt": {
+        "tr": "Büyüme görünümü: büyüyenler kırmızı, gerisi gri",
+        "en": "Growth view: growing files in red, the rest in grey"
+      }
+    },
+    {
+      "src": "/projects/bytropolis-night.webp",
+      "alt": {
+        "tr": "Şehir gece",
+        "en": "The city at night"
+      }
+    },
+    {
+      "src": "/projects/bytropolis-theme.webp",
+      "alt": {
+        "tr": "Orta çağ teması",
+        "en": "Medieval theme"
+      }
+    }
+  ],
+  "note": {
+    "tr": "Erken sürüm. Ekran görüntüleri uygulamanın içindeki örnek şehirden, gerçek bir disk değil.",
+    "en": "Early release. Screenshots show the built-in sample city, not a real disk."
+  }
+}
