@@ -15,7 +15,9 @@ const projects = defineCollection({
     description: text,
     features: z.object({ tr: z.array(z.string()), en: z.array(z.string()) }),
     tech: z.array(z.string()),
-    repo: z.string(),
+    repo: z.string().optional(), // boşsa kaynak kod bağlantısı ve GitHub bilgisi gösterilmez
+    spotlight: z.number().optional(), // ana sayfadaki vitrin sırası
+    challenge: z.object({ problem: text, solution: text }).optional(),
     links: z
       .array(z.object({ label: text, url: z.string().url() }))
       .default([]),

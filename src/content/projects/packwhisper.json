@@ -108,5 +108,16 @@
         "en": "Context menu: apply as filter, bookmark, copy"
       }
     }
-  ]
+  ],
+  "spotlight": 3,
+  "challenge": {
+    "problem": {
+      "tr": "Çözümlenmiş her paket bellekte yaklaşık 4,8 KB yer tutuyordu. 135 MB'lık, 500.000 paketlik bir dosya 40 saniyede açılıyor, bellek sınırı içinde yalnızca 100.000 paket kalıyordu.",
+      "en": "Every decoded packet took about 4.8 KB of memory. A 135 MB file with 500,000 packets took 40 seconds to load and only 100,000 packets fit within the memory limit."
+    },
+    "solution": {
+      "tr": "Alan ağaçlarını saklamayı bıraktım, yinelenen metin ve adresleri paylaştırdım; ayrıntı istenince paketi ham baytlardan yeniden çözümlüyorum. Paket başına yaklaşık 800 bayta indi, aynı dosya yaklaşık 23 saniyede açılıyor.",
+      "en": "I stopped storing field trees, shared repeated strings and addresses, and decode a packet again from its raw bytes when details are requested. That is about 800 bytes per packet, and the same file now loads in about 23 seconds."
+    }
+  }
 }

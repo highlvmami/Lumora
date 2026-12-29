@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Spotlight from '../components/Spotlight.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import { getProjects } from '../lib/projects';
 import { getPosts } from '../lib/posts';
@@ -8,6 +9,8 @@ const { lang } = Astro.props as { lang: Lang };
 const tr = t(lang);
 const projects = await getProjects();
 const latest = (await getPosts(lang)).slice(0, 2);
+const spotlight = projects.filter((p) => p.data.spotlight).sort((a, b) => a.data.spotlight! - b.data.spotlight!);
+const openShare = Math.round((projects.filter((p) => p.data.repo).length / projects.length) * 100);
 const live = projects.filter((p) => p.data.status === 'live').length;
 const alternates = { tr: routes.home.tr, en: routes.home.en };
 const title = tr('hero.title');
@@ -39,10 +42,20 @@ const key = (s: string) => s.replace(/\s+/g, '_');
       <span class="p">{'{'}</span><br />
       <span class="p">&nbsp;&nbsp;</span><span class="k">"{key(tr('home.stats.projects'))}"</span><span class="p">: </span><span class="v" data-count={projects.length}>{projects.length}</span><span class="p">,</span><br />
       <span class="p">&nbsp;&nbsp;</span><span class="k">"{key(tr('home.stats.live'))}"</span><span class="p">: </span><span class="v" data-count={live}>{live}</span><span class="p">,</span><br />
-      <span class="p">&nbsp;&nbsp;</span><span class="k">"{key(tr('home.stats.open'))}"</span><span class="p">: </span><span class="s">"100%"</span><br />
+      <span class="p">&nbsp;&nbsp;</span><span class="k">"{key(tr('home.stats.open'))}"</span><span class="p">: </span><span class="s">"{openShare}%"</span><br />
       <span class="p">{'}'}</span>
     </div>
   </div>
+
+  <section class="mx-auto mt-20 max-w-6xl px-4 sm:px-6" aria-labelledby="spotlight">
+    <div class="section-head">
+      <h2 id="spotlight" class="head2">{tr('home.spotlight')}</h2>
+    </div>
+    <p class="comment -mt-3 mb-6">{tr('home.spotlightText')}</p>
+    <div class="grid gap-6">
+      {spotlight.map((p) => <Spotlight lang={lang} project={p} />)}
+    </div>
+  </section>
 
   <section class="mx-auto mt-20 max-w-6xl px-4 sm:px-6" aria-labelledby="featured" data-fav-section hidden>
     <div class="section-head">

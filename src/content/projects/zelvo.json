@@ -1,0 +1,100 @@
+{
+  "name": "Zelvo",
+  "order": 15,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Web tarayıcısı",
+    "en": "Web browser"
+  },
+  "tagline": {
+    "tr": "Hızlı, gizlilik odaklı ve baştan sona özelleştirilebilen Windows web tarayıcısı.",
+    "en": "A fast, privacy-focused and deeply customizable web browser for Windows."
+  },
+  "description": {
+    "tr": "Electron ve TypeScript ile yazılmış masaüstü tarayıcı. Dikey sekmeler, sekme grupları, bölünmüş ekran, reklam ve takipçi engelleyici, şifre kasası, okuma modu ve Ctrl+K komut çubuğu gibi özellikler sunar. Arama Google'ın kendi sayfasında yapılır; Zelvo üstüne arama modları ve filtreler ekler. Ücretli API veya anahtar gerektirmez, kendini günceller.",
+    "en": "A desktop browser written with Electron and TypeScript. It offers vertical tabs, tab groups, split view, an ad and tracker blocker, a password vault, reader mode and a Ctrl+K command bar. Search happens on Google's own page, with Zelvo adding search modes and filters on top. No paid API or key is needed and it updates itself."
+  },
+  "features": {
+    "tr": [
+      "Dikey sekmeler, sekme grupları ve bölünmüş ekran",
+      "Arama modları ve Google sonuçlarında filtre çubuğu",
+      "Reklam ve takipçi engelleyici, gizli sekme, kilit ekranı",
+      "Şifre kasası, okuma modu, ekran görüntüsü ve PDF araçları",
+      "Derin özelleştirme: temalar, yeni sekme, kısayollar",
+      "Kendini güncelleyen kurulum ve taşınabilir sürüm"
+    ],
+    "en": [
+      "Vertical tabs, tab groups and split view",
+      "Search modes and a filter bar on Google results",
+      "Ad and tracker blocker, private tabs, lock screen",
+      "Password vault, reader mode, screenshot and PDF tools",
+      "Deep customization: themes, new tab page, shortcuts",
+      "Self-updating installer and portable build"
+    ]
+  },
+  "tech": [
+    "Electron",
+    "TypeScript"
+  ],
+  "repo": "highlvmami/Zelvo",
+  "links": [
+    {
+      "label": {
+        "tr": "Windows için indir",
+        "en": "Download for Windows"
+      },
+      "url": "https://github.com/highlvmami/Zelvo/releases/latest"
+    }
+  ],
+  "accent": "#5b5fef",
+  "icon": "🧭",
+  "screenshots": [
+    {
+      "src": "/projects/zelvo-yeni-sekme.webp",
+      "alt": {
+        "tr": "Yeni sekme ve hızlı erişim",
+        "en": "New tab and quick access"
+      }
+    },
+    {
+      "src": "/projects/zelvo-bolunmus.webp",
+      "alt": {
+        "tr": "Sekme grupları ve bölünmüş ekran",
+        "en": "Tab groups and split view"
+      }
+    },
+    {
+      "src": "/projects/zelvo-ayarlar.webp",
+      "alt": {
+        "tr": "Ayarlar",
+        "en": "Settings"
+      }
+    },
+    {
+      "src": "/projects/zelvo-komut.webp",
+      "alt": {
+        "tr": "Komut çubuğu",
+        "en": "Command bar"
+      }
+    },
+    {
+      "src": "/projects/zelvo-dikey.webp",
+      "alt": {
+        "tr": "Dikey sekmeler",
+        "en": "Vertical tabs"
+      }
+    }
+  ],
+  "spotlight": 1,
+  "challenge": {
+    "problem": {
+      "tr": "Arama filtreleri yalnızca adres çubuğundan yapılan aramalarda işliyordu; site listesi uzayınca Google listeye tam uymuyor, sayfa yavaş yüklenince gizleme de geç başlıyordu.",
+      "en": "Search filters only applied to searches made from the address bar; with a long site list Google did not follow it exactly, and hiding started late on slow-loading pages."
+    },
+    "solution": {
+      "tr": "Google sayfasında yazılan aramaya da aynı filtreyi ekledim, liste dışı sonuçları sayfa yüklenirken gizleyip kaç tane olduğunu gösterdim. Google sayfa yapısını değiştirirse bunun bozulabileceğini sürüm notlarında belirttim.",
+      "en": "I applied the same filter to searches typed on Google's page and hid off-list results while the page is loading, showing how many were hidden. The release notes state that a Google page layout change can break this."
+    }
+  }
+}

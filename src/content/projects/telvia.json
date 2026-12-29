@@ -1,0 +1,102 @@
+{
+  "name": "Telvia",
+  "order": 16,
+  "featured": true,
+  "status": "live",
+  "category": {
+    "tr": "Yapay zekâ uygulaması",
+    "en": "AI app"
+  },
+  "tagline": {
+    "tr": "Fincanının fotoğrafını 3D bir falcıya gösterdiğin, yapay zekâ destekli kahve falı uygulaması.",
+    "en": "An AI coffee-reading app where you show a photo of your cup to a 3D fortune teller."
+  },
+  "description": {
+    "tr": "Fincan fotoğrafını yorumlayan, bulduğu şekilleri fotoğrafın üstünde işaretleyen ve falı hikâye gibi anlatan bir web uygulaması. Onayladığın bilgileri hatırlar, tekrar eden sembolleri sayar ve tahminlerin çıkıp çıkmadığını sorar. Telefona uygulama olarak kurulabilir. Yalnızca eğlence amaçlıdır.",
+    "en": "A web app that reads a photo of your cup, circles the shapes it finds and tells the reading as a story. It remembers facts you approve, counts recurring symbols and asks whether predictions came true. It can be installed on a phone. For entertainment only."
+  },
+  "features": {
+    "tr": [
+      "3D falcı ve sesli okuma",
+      "Fotoğraf üstünde işaretlenen semboller",
+      "Onaylı hafıza, zaman çizelgesi ve sembol sözlüğü",
+      "Arka planda hazırlanan fal ve \"Falın hazır\" bildirimi",
+      "PWA ve Android uygulaması"
+    ],
+    "en": [
+      "3D fortune teller with read-aloud",
+      "Symbols circled on your photo",
+      "Opt-in memory, timeline and symbol dictionary",
+      "Readings prepared in the background with a push notification",
+      "PWA and Android app"
+    ]
+  },
+  "tech": [
+    "React",
+    "TypeScript",
+    "Three.js",
+    "Hono",
+    "Cloudflare Workers",
+    "D1",
+    "Queues",
+    "Gemini API",
+    "PWA"
+  ],
+  "links": [
+    {
+      "label": {
+        "tr": "Uygulamayı aç",
+        "en": "Open the app"
+      },
+      "url": "https://telvia.muhammetorucoglugfb.workers.dev"
+    }
+  ],
+  "accent": "#8b5cf6",
+  "icon": "☕",
+  "note": {
+    "tr": "Kaynak kodu özel bir depoda tutulur.",
+    "en": "The source code lives in a private repository."
+  },
+  "screenshots": [
+    {
+      "src": "/projects/telvia-fal.webp",
+      "alt": {
+        "tr": "Falcı, işaretlenen semboller ve yorum",
+        "en": "Fortune teller, circled symbols and reading"
+      }
+    },
+    {
+      "src": "/projects/telvia-zaman.webp",
+      "alt": {
+        "tr": "Zaman çizelgesi",
+        "en": "Timeline"
+      }
+    },
+    {
+      "src": "/projects/telvia-semboller.webp",
+      "alt": {
+        "tr": "Kişisel sembol sözlüğü",
+        "en": "Personal symbol dictionary"
+      }
+    },
+    {
+      "src": "/projects/telvia-mobil.webp",
+      "alt": {
+        "tr": "Telefonda 3D falcı",
+        "en": "3D fortune teller on a phone"
+      },
+      "portrait": true
+    }
+  ],
+  "spotlight": 4,
+  "challenge": {
+    "problem": {
+      "tr": "Falın hazırlanması uzun sürdüğünde, uygulama arka plana atılır ya da bağlantı koparsa fal yarıda kalıyordu.",
+      "en": "Readings take a while, and if the app was backgrounded or the connection dropped, the reading was lost halfway."
+    },
+    "solution": {
+      "tr": "Üretimi Cloudflare Queues ile sunucuya taşıdım; iş kilidi aynı falın iki kez işlenmesini önlüyor, kuyruğa ulaşmayan fal yeniden deneniyor, takılan fal hata sayılıp hak iade ediliyor. Bitince bildirim gidiyor.",
+      "en": "I moved generation to the server with Cloudflare Queues: a job lock prevents double processing, a reading that never reached the queue is retried, a stuck one is failed and the quota refunded. A notification is sent when it is ready."
+    }
+  }
+}

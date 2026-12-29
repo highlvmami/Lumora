@@ -1,0 +1,33 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { projectUrl, t, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; project: CollectionEntry<'projects'> }
+const { lang, project } = Astro.props;
+const tr = t(lang);
+const p = project.data;
+const cover = p.screenshots[0];
+---
+<article class="card grid overflow-hidden md:grid-cols-2">
+  {cover && (
+    <a href={projectUrl(lang, project.id)} class="flex items-center border-b md:border-b-0 md:border-r" style="border-color:var(--line-strong)">
+      <img src={cover.src} alt={cover.alt[lang]} loading="lazy" decoding="async" class="aspect-[16/10] w-full object-cover object-top" />
+    </a>
+  )}
+  <div class="flex min-w-0 flex-col gap-3 p-5 sm:p-7">
+    <span class="kicker">{p.category[lang]}</span>
+    <h3 class="text-[1.6rem] font-bold leading-tight tracking-tight">{p.name}</h3>
+    <p class="leading-relaxed text-white/75">{p.tagline[lang]}</p>
+    {p.challenge && (
+      <dl class="space-y-2 border-t pt-3 text-sm leading-relaxed" style="border-color:var(--line)">
+        <dt class="kicker">{tr('project.problem')}</dt>
+        <dd class="text-white/70">{p.challenge.problem[lang]}</dd>
+        <dt class="kicker pt-1">{tr('project.solution')}</dt>
+        <dd class="text-white/70">{p.challenge.solution[lang]}</dd>
+      </dl>
+    )}
+    <div class="mt-auto flex flex-wrap gap-3 pt-3">
+      {p.links.slice(0, 1).map((l) => <a href={l.url} rel="noopener" class="btn">{l.label[lang]} →</a>)}
+      <a href={projectUrl(lang, project.id)} class="btn-ghost">{tr('spotlight.more')}</a>
+    </div>
+  </div>
+</article>
